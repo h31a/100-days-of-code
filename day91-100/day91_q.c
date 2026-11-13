@@ -1,0 +1,13 @@
+#include<stdio.h>
+struct Student
+{
+    char name[50];
+    int roll_no,marks;
+};
+int main()
+{
+    struct Student s;
+    scanf("%s%d%d",s.name,&s.roll_no,&s.marks);
+    printf("Name: %s | Roll: %d | Marks: %d",s.name,s.roll_no,s.marks);
+    return 0;
+}
